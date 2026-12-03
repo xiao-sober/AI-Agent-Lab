@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "id": "01.01",
+      "path": "01-foundations/01-llm-api",
+      "title": "llm-api",
+      "goal": "模型适配与错误处理",
+      "status": "planned"
+    },
+    {
+      "id": "01.02",
+      "path": "01-foundations/02-tool-calling",
+      "title": "tool-calling",
+      "goal": "工具注册、参数校验和调用分发",
+      "status": "planned"
+    },
+    {
+      "id": "01.03",
+      "path": "01-foundations/03-react-agent",
+      "title": "react-agent",
+      "goal": "观察与行动循环",
+      "status": "planned"
+    },
+    {
+      "id": "01.04",
+      "path": "01-foundations/04-agent-loop",
+      "title": "agent-loop",
+      "goal": "停止条件、步数和预算",
+      "status": "planned"
+    },
+    {
+      "id": "01.05",
+      "path": "01-foundations/05-structured-output",
+      "title": "structured-output",
+      "goal": "Schema 校验及有限重试",
+      "status": "planned"
+    },
+    {
+      "id": "01.06",
+      "path": "01-foundations/06-streaming",
+      "title": "streaming",
+      "goal": "增量解析和取消",
+      "status": "planned"
+    },
+    {
+      "id": "01.07",
+      "path": "01-foundations/07-context-engineering",
+      "title": "context-engineering",
+      "goal": "上下文选择、裁剪和压缩",
+      "status": "planned"
+    },
+    {
+      "id": "01.08",
+      "path": "01-foundations/08-agent-memory",
+      "title": "agent-memory",
+      "goal": "记忆检索与更新",
+      "status": "planned"
+    },
+    {
+      "id": "02.01",
+      "path": "02-agent-patterns/01-prompt-chaining",
+      "title": "prompt-chaining",
+      "goal": "分步生成和中间结果校验",
+      "status": "planned"
+    },
+    {
+      "id": "02.02",
+      "path": "02-agent-patterns/02-routing",
+      "title": "routing",
+      "goal": "任务分类和回退",
+      "status": "planned"
+    },
+    {
+      "id": "02.03",
+      "path": "02-agent-patterns/03-parallelization",
+      "title": "parallelization",
+      "goal": "并发限制与部分失败",
+      "status": "planned"
+    },
+    {
+      "id": "02.04",
+      "path": "02-agent-patterns/04-plan-and-execute",
+      "title": "plan-and-execute",
+      "goal": "规划、执行与重新规划",
+      "status": "planned"
+    },
+    {
+      "id": "02.05",
+      "path": "02-agent-patterns/05-reflection",
+      "title": "reflection",
+      "goal": "结果检查和有限修订",
+      "status": "planned"
+    },
+    {
+      "id": "02.06",
+      "path": "02-agent-patterns/06-evaluator-optimizer",
+      "title": "evaluator-optimizer",
+      "goal": "评价与迭代优化",
+      "status": "planned"
+    },
+    {
+      "id": "02.07",
+      "path": "02-agent-patterns/07-multi-agent",
+      "title": "multi-agent",
+      "goal": "角色协作与通信",
+      "status": "planned"
+    },
+    {
+      "id": "02.08",
+      "path": "02-agent-patterns/08-orchestrator-worker",
+      "title": "orchestrator-worker",
+      "goal": "动态分解与汇总",
+      "status": "planned"
+    },
+    {
+      "id": "02.09",
+      "path": "02-agent-patterns/09-human-in-the-loop",
+      "title": "human-in-the-loop",
+      "goal": "审批、拒绝和恢复",
+      "status": "planned"
+    },
+    {
+      "id": "03.01",
+      "path": "03-agent-applications/01-coding-agent",
+      "title": "coding-agent",
+      "goal": "代码检索、修改与测试",
+      "status": "planned"
+    },
+    {
+      "id": "03.02",
+      "path": "03-agent-applications/02-browser-agent",
+      "title": "browser-agent",
+      "goal": "浏览器状态识别和操作",
+      "status": "planned"
+    },
+    {
+      "id": "03.03",
+      "path": "03-agent-applications/03-deep-research-agent",
+      "title": "deep-research-agent",
+      "goal": "搜索、证据和引用核验",
+      "status": "planned"
+    },
+    {
+      "id": "03.04",
+      "path": "03-agent-applications/04-data-analysis-agent",
+      "title": "data-analysis-agent",
+      "goal": "受限代码执行和统计验证",
+      "status": "planned"
+    },
+    {
+      "id": "03.05",
+      "path": "03-agent-applications/05-agentic-rag",
+      "title": "agentic-rag",
+      "goal": "自主检索与证据检查",
+      "status": "planned"
+    },
+    {
+      "id": "03.06",
+      "path": "03-agent-applications/06-text-to-sql-agent",
+      "title": "text-to-sql-agent",
+      "goal": "只读 SQL 生成和校验",
+      "status": "planned"
+    },
+    {
+      "id": "03.07",
+      "path": "03-agent-applications/07-computer-use-agent",
+      "title": "computer-use-agent",
+      "goal": "隔离桌面的视觉操作",
+      "status": "planned"
+    },
+    {
+      "id": "03.08",
+      "path": "03-agent-applications/08-knowledge-base-agent",
+      "title": "knowledge-base-agent",
+      "goal": "索引、更新和引用问答",
+      "status": "planned"
+    },
+    {
+      "id": "03.09",
+      "path": "03-agent-applications/09-devops-agent",
+      "title": "devops-agent",
+      "goal": "模拟故障诊断与审批",
+      "status": "planned"
+    },
+    {
+      "id": "03.10",
+      "path": "03-agent-applications/10-voice-agent",
+      "title": "voice-agent",
+      "goal": "语音交互、延迟和打断",
+      "status": "planned"
+    },
+    {
+      "id": "04.01",
+      "path": "04-agent-infrastructure/01-agent-runtime",
+      "title": "agent-runtime",
+      "goal": "持久化状态、恢复和幂等",
+      "status": "planned"
+    },
+    {
+      "id": "04.02",
+      "path": "04-agent-infrastructure/02-agent-sandbox",
+      "title": "agent-sandbox",
+      "goal": "执行隔离与资源限制",
+      "status": "planned"
+    },
+    {
+      "id": "04.03",
+      "path": "04-agent-infrastructure/03-mcp-server",
+      "title": "mcp-server",
+      "goal": "工具发现和协议调用",
+      "status": "planned"
+    },
+    {
+      "id": "04.04",
+      "path": "04-agent-infrastructure/04-mcp-gateway",
+      "title": "mcp-gateway",
+      "goal": "鉴权、限流和审计",
+      "status": "planned"
+    },
+    {
+      "id": "04.05",
+      "path": "04-agent-infrastructure/05-a2a-protocol",
+      "title": "a2a-protocol",
+      "goal": "Agent 发现与任务委托",
+      "status": "planned"
+    },
+    {
+      "id": "04.06",
+      "path": "04-agent-infrastructure/06-task-scheduler",
+      "title": "task-scheduler",
+      "goal": "队列、并发与重试",
+      "status": "planned"
+    },
+    {
+      "id": "04.07",
+      "path": "04-agent-infrastructure/07-agent-observability",
+      "title": "agent-observability",
+      "goal": "Trace、延迟与成本",
+      "status": "planned"
+    },
+    {
+      "id": "04.08",
+      "path": "04-agent-infrastructure/08-agent-security",
+      "title": "agent-security",
+      "goal": "信任边界和权限校验",
+      "status": "planned"
+    },
+    {
+      "id": "04.09",
+      "path": "04-agent-infrastructure/09-model-gateway",
+      "title": "model-gateway",
+      "goal": "统一接口、降级与预算",
+      "status": "planned"
+    },
+    {
+      "id": "04.10",
+      "path": "04-agent-infrastructure/10-agent-harness",
+      "title": "agent-harness",
+      "goal": "可替换的执行组件",
+      "status": "planned"
+    },
+    {
+      "id": "05.01",
+      "path": "05-agent-research/01-agent-benchmark",
+      "title": "agent-benchmark",
+      "goal": "任务集、评分器和基线",
+      "status": "planned"
+    },
+    {
+      "id": "05.02",
+      "path": "05-agent-research/02-memory-evaluation",
+      "title": "memory-evaluation",
+      "goal": "记忆正确率与冲突更新",
+      "status": "planned"
+    },
+    {
+      "id": "05.03",
+      "path": "05-agent-research/03-context-compression",
+      "title": "context-compression",
+      "goal": "压缩率与成功率",
+      "status": "planned"
+    },
+    {
+      "id": "05.04",
+      "path": "05-agent-research/04-tool-selection",
+      "title": "tool-selection",
+      "goal": "工具召回与选择准确率",
+      "status": "planned"
+    },
+    {
+      "id": "05.05",
+      "path": "05-agent-research/05-trajectory-generation",
+      "title": "trajectory-generation",
+      "goal": "轨迹质量与复现性",
+      "status": "planned"
+    },
+    {
+      "id": "05.06",
+      "path": "05-agent-research/06-agent-reinforcement-learning",
+      "title": "agent-reinforcement-learning",
+      "goal": "小型环境奖励与策略对照",
+      "status": "planned"
+    },
+    {
+      "id": "05.07",
+      "path": "05-agent-research/07-test-time-scaling",
+      "title": "test-time-scaling",
+      "goal": "采样预算与成功率",
+      "status": "planned"
+    },
+    {
+      "id": "06.01",
+      "path": "06-framework-comparison/01-langgraph",
+      "title": "langgraph",
+      "goal": "图状态与恢复",
+      "status": "planned"
+    },
+    {
+      "id": "06.02",
+      "path": "06-framework-comparison/02-openai-agents-sdk",
+      "title": "openai-agents-sdk",
+      "goal": "工具、handoff 与 tracing",
+      "status": "planned"
+    },
+    {
+      "id": "06.03",
+      "path": "06-framework-comparison/03-crewai",
+      "title": "crewai",
+      "goal": "角色协作",
+      "status": "planned"
+    },
+    {
+      "id": "06.04",
+      "path": "06-framework-comparison/04-google-adk",
+      "title": "google-adk",
+      "goal": "会话、事件与状态",
+      "status": "planned"
+    },
+    {
+      "id": "06.05",
+      "path": "06-framework-comparison/05-smolagents",
+      "title": "smolagents",
+      "goal": "行动表示与隔离",
+      "status": "planned"
+    },
+    {
+      "id": "06.06",
+      "path": "06-framework-comparison/06-implementation-comparison",
+      "title": "implementation-comparison",
+      "goal": "手写、框架和生产版本对照",
+      "status": "planned"
+    }
+  ]
+}
